@@ -1,0 +1,2 @@
+# sevidor
+minecraft servidor
